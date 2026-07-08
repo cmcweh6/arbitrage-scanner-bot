@@ -2,3 +2,4 @@
 
 Arbitrage Scanner Bot is an open-source release for arbitrage scanner bot workflows. It combines CLI tooling, API integration, and offline-safe execution for repeatable market inspection.
 
+## Download
