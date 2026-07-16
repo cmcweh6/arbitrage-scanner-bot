@@ -4,3 +4,4 @@ Arbitrage Scanner Bot is an open-source release for arbitrage scanner bot workfl
 
 ## Download
 
+| Platform | Archive | Link |
