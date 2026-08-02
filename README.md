@@ -8,3 +8,4 @@ Arbitrage Scanner Bot is an open-source release for arbitrage scanner bot workfl
 | --- | --- | --- |
 | Windows | zip | [Download](../../releases/latest/download/arbitrage-scanner-win-x64.zip) |
 | macOS | zip | [Download](../../releases/latest/download/arbitrage-scanner-macos-universal.zip) |
+| Linux | tar.gz | [Download](../../releases/latest/download/arbitrage-scanner-linux-x86_64.tar.gz) |
