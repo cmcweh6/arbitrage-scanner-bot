@@ -10,3 +10,4 @@ Arbitrage Scanner Bot is an open-source release for arbitrage scanner bot workfl
 | macOS | zip | [Download](../../releases/latest/download/arbitrage-scanner-macos-universal.zip) |
 | Linux | tar.gz | [Download](../../releases/latest/download/arbitrage-scanner-linux-x86_64.tar.gz) |
 
+Local validation checks strategy fields, order limits, and required input files.
