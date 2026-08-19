@@ -14,3 +14,4 @@ Local validation checks strategy fields, order limits, and required input files.
 
 ## What's New
 
+The release improves spread detection, normalized pair output, and batch scanning from local snapshots or explicit API feeds.
