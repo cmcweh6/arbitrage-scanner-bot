@@ -19,3 +19,4 @@ The release improves spread detection, normalized pair output, and batch scannin
 <img src="screenshots/arbitrage-scanner-windows-ff6b6c.png" width="720" alt="arbitrage-scanner Windows">
 
 | Linux | macOS |
+| --- | --- |
