@@ -25,3 +25,4 @@ The release improves spread detection, normalized pair output, and batch scannin
 Export reports as JSON when another script needs to consume the results.
 
 ## Output
+
