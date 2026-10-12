@@ -26,3 +26,4 @@ Export reports as JSON when another script needs to consume the results.
 
 ## Output
 
+Provide market inputs, select the pair set, and scan spreads to produce a ranked opportunity list for review.
