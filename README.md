@@ -31,3 +31,4 @@ Provide market inputs, select the pair set, and scan spreads to produce a ranked
 The scanner prints normalized bid, ask, spread, and route details in a deterministic table or JSON report.
 
 ![arbitrage-scanner verification output](screenshots/arbitrage-scanner-view1-1f8083.png)
+
