@@ -32,3 +32,4 @@ The scanner prints normalized bid, ask, spread, and route details in a determini
 
 ![arbitrage-scanner verification output](screenshots/arbitrage-scanner-view1-1f8083.png)
 
+Strategy files stay explicit so changes to parameters are easy to review. Reports preserve consistent field names across runs for straightforward comparison.
