@@ -39,3 +39,4 @@ Strategy files stay explicit so changes to parameters are easy to review. Report
 Release notes and checksum details live in [CHANGELOG.md](CHANGELOG.md) and [CHECKSUMS.md](CHECKSUMS.md).
 
 - Added normalized pair snapshots for repeatable scans.
+- Improved spread ranking and JSON output fields.
