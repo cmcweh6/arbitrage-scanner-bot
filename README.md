@@ -41,3 +41,4 @@ Release notes and checksum details live in [CHANGELOG.md](CHANGELOG.md) and [CHE
 - Added normalized pair snapshots for repeatable scans.
 - Improved spread ranking and JSON output fields.
 - Refreshed release archives and checksum records.
+- Review every planned action against current conditions before connecting a live adapter.
