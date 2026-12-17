@@ -44,3 +44,4 @@ Release notes and checksum details live in [CHANGELOG.md](CHANGELOG.md) and [CHE
 - Review every planned action against current conditions before connecting a live adapter.
 
 ## License
+
